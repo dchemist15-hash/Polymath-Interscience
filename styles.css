@@ -28,3 +28,14 @@
   background-color: #005fcc;
   transform: translateY(-3px);
 }
+/* Scroll Progress Bar */
+#progressBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #0077ff, #00c3ff);
+  width: 0%;
+  z-index: 1001;
+  transition: width 0.1s ease-out;
+}
